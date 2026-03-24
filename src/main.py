@@ -187,7 +187,7 @@ class KP_GUI:
 
 
 if __name__ == "__main__":
-    # 安装依赖提示
+
     try:
         import pandas as pd
         import matplotlib.pyplot as plt
