@@ -1,7 +1,3 @@
-"""
-D{0-1}背包问题求解系统 - 主程序
-功能：提供图形用户界面，整合所有模块功能
-"""
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 import os
@@ -9,7 +5,6 @@ from data_processor import read_kp_data
 from knapsack_algorithm import dynamic_programming_solve, sort_item_sets_by_ratio
 from visualization import plot_scatter
 from file_io import save_result_to_txt, save_result_to_excel
-
 
 class KP_GUI:
     def __init__(self, root):
