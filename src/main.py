@@ -12,7 +12,7 @@ class KP_GUI:
         self.root.title("D{0-1}背包问题求解系统")
         self.root.geometry("800x600")
 
-        # 全局变量
+        #全局变量
         self.item_sets = []
         self.capacity = 0
         self.result_data = {}
